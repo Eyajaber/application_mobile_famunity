@@ -23,10 +23,10 @@ const SignUpForm = () => {
             Remember me
           </label>
         </div>
-        <button type="submit">Login</button>
+        <button type="submit">Sign up</button>
         <div className="register-link">
           <p>
-            Already have an account? <a href="/Login">Sign up</a>
+            Already have an account? <a href="/Login">Login</a>
           </p>
         </div>
       </from>
