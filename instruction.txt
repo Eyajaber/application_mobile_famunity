@@ -1,0 +1,2 @@
+mongodb+srv://asma:1191315700@cluster0.azb2hq4.mongodb.net/
+npm install express mongoose bcryptjs jsonwebtoken
