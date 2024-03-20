@@ -22,10 +22,12 @@ const Signup = () => {
   });
   const [error, setError] = useState("");
   const [passwordVisible, setPasswordVisible] = useState(false);
+
   const createAlert = () =>
     Alert.alert("ERROR", error, [
       { text: "OK", onPress: () => console.log("OK Pressed") },
     ]);
+
   const handleCreateAccount = async () => {
     try {
       const response = await axios.post("http://localhost:5000/user/signup", {
