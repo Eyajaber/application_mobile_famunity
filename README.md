@@ -249,7 +249,7 @@ Contributions are welcome! Please follow these steps:
 ## 📞 Contact
 
 **Project Team**
-- Eya JABER - [GitHub](https://github.com/eya-jaber)
+- Eya JABER - [GitHub](https://github.com/Eyajaber)
 - Eya WASSAR - [GitHub](https://github.com/eya-wassar)
 
 
